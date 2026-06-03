@@ -1,0 +1,79 @@
+body{
+    background-position: top left, bottom right;
+    background-image: url("bg-pattern-top.svg"), url("./images/bg-pattern-bottom.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-color: hsl(185, 75%, 39%);
+   
+
+}
+#G-container{
+    display: block;  
+    margin: 25vh 100px 120px 90vh;
+    background-color: hsl(225, 10%, 92%);
+    width: 47.8vh;
+    height: 55vh;
+    border-radius: 10px;
+}
+
+#words{
+    text-align: center;
+}
+
+#image{
+    margin: -50px 0px 0px 17vh;
+    border-radius: 360px;
+}
+
+#images{
+    border-radius: 10px 10px 0px 0px;
+}
+
+#Numbers{
+    display: flex;
+  border-top: solid;
+  border-width: 1px;
+  width: 100%;
+  margin-right: -90px;
+ margin: 30px 0px 0px 0px;
+
+}
+
+#num-1{
+    margin: 0px 20px 0px  30px;
+
+}
+
+#num-2{
+    margin: 0px 20px 0px  30px;
+
+}
+
+#num-3{
+    margin: 0px 20px 0px 40px ;
+
+}
+    
+   
+@media screen  and (max-width: 600px){
+    #G-container{
+        display: block;  
+    margin: 120px 0px 10px 20px;
+    background-color: hsl(225, 10%, 92%);
+    width: 37vh;
+    border-radius: 10px;
+
+    }
+
+    #image{
+    margin: -50px 0px 0px 13vh;
+    border-radius: 360px;
+    
+}
+
+#images{
+    border-radius: 10px 10px 0px 0px;
+    width: 37vh;
+}
+} 
+    
